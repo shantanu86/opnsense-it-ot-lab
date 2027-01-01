@@ -1,0 +1,9 @@
+display_time,interface,direction,source,protocol,destination,port,action,label,observation
+2027-01-01T14:08:47,LAN,in,10.10.10.2,ICMP,10.10.20.101,,block,LAB1 FW003 Block IT to OT,PLC ping
+2027-01-01T14:09:09,LAN,in,10.10.10.2,ICMP,10.10.30.10,,block,LAB1 FW005 Block IT to DMZ,DMZ ping
+2027-01-01T14:09:24,LAN,in,10.10.10.2,TCP,10.10.10.1,443,pass,anti-lockout rule,Management
+2027-01-01T14:11:08,LAN,in,10.10.10.2,TCP,10.10.20.101,502,block,LAB1 FW003 Block IT to OT,Modbus TCP port
+2027-01-01T14:11:35,LAN,in,10.10.10.2,TCP,10.10.20.20,4840,block,LAB1 FW003 Block IT to OT,OPC UA port
+2027-01-01T14:12:14,LAN,in,10.10.10.2,TCP,10.10.30.10,3389,block,LAB1 FW005 Block IT to DMZ,RDP port
+2027-01-01T14:13:17,LAN,in,10.10.10.2,TCP,10.10.30.10,22,block,LAB1 FW005 Block IT to DMZ,SSH port
+2027-01-01T14:13:28,LAN,in,10.10.10.2,UDP,10.10.30.10,137,block,LAB1 FW005 Block IT to DMZ,Incidental traffic
